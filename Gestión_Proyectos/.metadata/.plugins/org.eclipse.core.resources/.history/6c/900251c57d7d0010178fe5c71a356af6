@@ -1,0 +1,13 @@
+package co.gestionproyectos.jpa;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import co.gestionproyectos.entity.Proyecto;
+import co.gestionproyectos.entity.Usuario;
+
+public interface JpaProyecto extends JpaRepository<Proyecto, Integer>{
+	
+	Proyecto finByResponsable (Usuario responsable);
+	Proyecto findByNombreProyecto (String nombre);
+
+}

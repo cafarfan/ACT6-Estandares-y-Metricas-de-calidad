@@ -1,0 +1,5 @@
+package co.gestionproyectos.jpa;
+
+public interface JpaEquipo {
+
+}

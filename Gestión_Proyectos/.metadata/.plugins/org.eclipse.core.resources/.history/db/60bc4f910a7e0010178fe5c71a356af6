@@ -1,0 +1,59 @@
+package co.gestionproyectos.repository;
+
+import java.util.List;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Repository;
+
+import co.gestionproyectos.entity.Proyecto;
+import co.gestionproyectos.jpa.JpaProyecto;
+
+@Repository
+public class ProyectoRepository implements ProyectoRepositoryI {
+
+	@Autowired
+	JpaProyecto jpaProyecto;
+
+	@Override
+	public Proyecto insertProyecto(Proyecto proyecto) {
+
+		return jpaProyecto.save(proyecto);
+	}
+
+	@Override
+	public Proyecto updateProyecto(Proyecto proyecto) {
+
+		return jpaProyecto.save(proyecto);
+	}
+
+	@Override
+	public int deleteProyecto(int id) {
+		jpaProyecto.deleteById(id);
+		return id;
+	}
+
+	@Override
+	public Proyecto findIdProyecto(int id) {
+
+		return jpaProyecto.findById(id).orElse(null);
+	}
+
+	@Override
+	public List<Proyecto> listProyectos() {
+
+		return jpaProyecto.findAll();
+	}
+
+	@Override
+	public List<Proyecto> findByNombre(String nombre) {
+
+		return jpaProyecto.findByNombreProyecto(nombre);
+	}
+
+	@Override
+	public List<Proyecto> findByResponsableId(Integer responsableId) {
+
+		return jpaProyecto.findByResponsableProyecto(responsableId);
+	}
+
+}

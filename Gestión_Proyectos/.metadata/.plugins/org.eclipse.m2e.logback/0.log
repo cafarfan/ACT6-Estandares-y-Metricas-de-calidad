@@ -1,0 +1,369 @@
+2025-08-18 22:35:59,120 [Worker-2: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is not available. Remote download required.
+2025-08-18 22:44:14,369 [Worker-2: Import Getting Started Content] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: co.gestionproyectos:gestion_proyectos:1 @ C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\pom.xml.
+2025-08-18 22:44:17,518 [Worker-2: Import Getting Started Content] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /gestion_proyectos/src/main/java
+2025-08-18 22:44:17,527 [Worker-2: Import Getting Started Content] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /gestion_proyectos/src/main/resources
+2025-08-18 22:44:17,544 [Worker-2: Import Getting Started Content] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /gestion_proyectos/src/main/resources
+2025-08-18 22:44:17,561 [Worker-2: Import Getting Started Content] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /gestion_proyectos/src/test/java
+2025-08-18 22:44:17,566 [Worker-2: Import Getting Started Content] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /gestion_proyectos/src/test/resources
+2025-08-18 22:44:20,138 [Worker-2: Import Getting Started Content] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Imported and configured 1 project(s) in 9 sec
+2025-08-18 22:44:20,148 [Worker-2: Import Getting Started Content] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Update started
+2025-08-18 22:44:21,352 [Worker-2: Import Getting Started Content] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: co.gestionproyectos:gestion_proyectos:1 @ C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\pom.xml.
+2025-08-18 22:44:23,256 [Worker-2: Import Getting Started Content] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /gestion_proyectos/src/main/java
+2025-08-18 22:44:23,262 [Worker-2: Import Getting Started Content] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /gestion_proyectos/src/main/resources
+2025-08-18 22:44:23,265 [Worker-2: Import Getting Started Content] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /gestion_proyectos/src/main/resources
+2025-08-18 22:44:23,267 [Worker-2: Import Getting Started Content] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /gestion_proyectos/src/test/java
+2025-08-18 22:44:23,271 [Worker-2: Import Getting Started Content] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /gestion_proyectos/src/test/resources
+2025-08-18 22:44:24,526 [Worker-2: Import Getting Started Content] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Update completed for 1 poms: local refresh takes 0,00 sec, refresh facades takes 3,00 sec, update config takes 0,00 sec 
+2025-08-18 22:44:24,707 [Worker-32: Updating Maven Project] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Update started
+2025-08-18 22:44:25,705 [Worker-32: Updating Maven Project] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: co.gestionproyectos:gestion_proyectos:1 @ C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\pom.xml.
+2025-08-18 22:44:28,313 [Worker-32: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /gestion_proyectos/src/main/java
+2025-08-18 22:44:28,317 [Worker-32: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /gestion_proyectos/src/main/resources
+2025-08-18 22:44:28,321 [Worker-32: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /gestion_proyectos/src/main/resources
+2025-08-18 22:44:28,323 [Worker-32: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /gestion_proyectos/src/test/java
+2025-08-18 22:44:28,327 [Worker-32: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /gestion_proyectos/src/test/resources
+2025-08-18 22:44:29,196 [Worker-32: Updating Maven Project] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Update completed for 1 poms: local refresh takes 0,00 sec, refresh facades takes 3,00 sec, update config takes 0,00 sec 
+2025-08-18 22:44:31,016 [Worker-34: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-18 22:44:31,059 [Worker-34: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-18 22:44:31,071 [Worker-34: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-18 22:48:29,037 [Worker-34: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-18 22:48:29,060 [Worker-34: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-18 22:48:29,070 [Worker-34: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-18 22:48:29,842 [Worker-37: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-18 22:48:29,851 [Worker-37: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-18 22:48:29,866 [Worker-37: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-18 22:49:31,113 [Worker-34: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-18 22:49:31,145 [Worker-34: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-18 22:49:31,151 [Worker-34: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-18 22:58:41,780 [Worker-43: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-18 22:58:41,840 [Worker-43: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-18 22:58:41,857 [Worker-43: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-18 22:58:59,696 [Worker-42: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-18 22:58:59,768 [Worker-42: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-18 22:58:59,778 [Worker-42: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-18 23:04:12,504 [Worker-38: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-18 23:04:12,583 [Worker-38: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-18 23:04:12,593 [Worker-38: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-18 23:07:28,883 [Worker-42: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-18 23:07:28,971 [Worker-42: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-18 23:07:28,980 [Worker-42: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-18 23:13:48,513 [Worker-46: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-18 23:13:48,569 [Worker-46: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-18 23:13:48,581 [Worker-46: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-19 18:38:30,652 [Worker-57: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-19 18:38:30,769 [Worker-57: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-19 18:38:30,785 [Worker-57: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-19 20:10:35,896 [Worker-80: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-19 20:10:36,891 [Worker-80: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-19 20:10:36,961 [Worker-80: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-19 20:12:30,615 [Worker-76: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-19 20:12:30,649 [Worker-76: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-19 20:12:30,655 [Worker-76: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-19 20:13:52,884 [Worker-79: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-19 20:13:52,970 [Worker-79: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-19 20:13:52,974 [Worker-79: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-19 20:29:08,745 [Worker-88: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-19 20:29:08,891 [Worker-88: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-19 20:29:08,901 [Worker-88: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-19 20:29:17,339 [Worker-84: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-19 20:29:17,367 [Worker-84: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-19 20:29:17,371 [Worker-84: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-19 20:29:22,583 [Worker-88: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-19 20:29:22,593 [Worker-88: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-19 20:29:22,596 [Worker-88: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-19 20:32:35,615 [Worker-88: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-19 20:32:35,625 [Worker-88: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-19 20:32:35,628 [Worker-88: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-19 20:34:15,551 [Worker-83: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-19 20:34:15,573 [Worker-83: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-19 20:34:15,577 [Worker-83: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-19 21:02:02,154 [Worker-93: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-19 21:02:02,328 [Worker-93: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-19 21:02:02,339 [Worker-93: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-19 21:30:31,883 [Worker-113: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-19 21:30:31,955 [Worker-113: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-19 21:30:31,965 [Worker-113: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-19 21:58:33,794 [Worker-129: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-19 21:58:33,821 [Worker-129: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-19 21:58:33,824 [Worker-129: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-19 22:10:13,840 [Worker-129: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-19 22:10:13,996 [Worker-129: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-19 22:10:14,006 [Worker-129: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-19 22:11:18,396 [Worker-135: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-19 22:11:18,428 [Worker-135: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-19 22:11:18,439 [Worker-135: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-19 22:11:59,032 [Worker-134: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-19 22:11:59,041 [Worker-134: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-19 22:11:59,045 [Worker-134: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-19 22:12:14,312 [Worker-137: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-19 22:12:14,334 [Worker-137: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-19 22:12:14,338 [Worker-137: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-19 22:12:39,145 [Worker-137: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-19 22:12:39,169 [Worker-137: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-19 22:12:39,171 [Worker-137: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-19 22:13:09,050 [Worker-133: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-19 22:13:09,063 [Worker-133: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-19 22:13:09,071 [Worker-133: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-19 22:16:33,628 [Worker-134: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-19 22:16:33,657 [Worker-134: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-19 22:16:33,668 [Worker-134: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-19 22:28:55,077 [Worker-140: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-19 22:28:55,149 [Worker-140: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-19 22:28:55,154 [Worker-140: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-19 22:42:47,137 [Worker-143: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-19 22:42:47,214 [Worker-143: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-19 22:42:47,220 [Worker-143: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-19 22:42:50,847 [Worker-140: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-19 22:42:50,892 [Worker-140: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-19 22:42:50,895 [Worker-140: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-19 23:01:41,179 [Worker-149: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-19 23:01:41,271 [Worker-149: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-19 23:01:41,279 [Worker-149: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-19 23:01:53,099 [Worker-148: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-19 23:01:53,156 [Worker-148: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-19 23:01:53,160 [Worker-148: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-19 23:03:03,492 [Worker-140: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-19 23:03:03,505 [Worker-140: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-19 23:03:03,510 [Worker-140: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-19 23:04:18,167 [Worker-151: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-19 23:04:18,197 [Worker-151: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-19 23:04:18,200 [Worker-151: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-19 23:22:11,203 [Worker-156: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-19 23:22:11,316 [Worker-156: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-19 23:22:11,324 [Worker-156: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-19 23:25:58,774 [Worker-156: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-19 23:25:58,797 [Worker-156: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-19 23:25:58,803 [Worker-156: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-19 23:32:46,603 [Worker-165: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-19 23:32:46,627 [Worker-165: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-19 23:32:46,633 [Worker-165: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-19 23:36:33,141 [Worker-166: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-19 23:36:33,150 [Worker-166: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-19 23:36:33,154 [Worker-166: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-19 23:36:48,910 [Worker-167: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-19 23:36:48,940 [Worker-167: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-19 23:36:48,942 [Worker-167: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-19 23:41:43,795 [Worker-169: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-19 23:41:43,830 [Worker-169: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-19 23:41:43,836 [Worker-169: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-19 23:43:18,297 [Worker-169: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-19 23:43:18,348 [Worker-169: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-19 23:43:18,351 [Worker-169: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-20 00:18:25,212 [Worker-186: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-20 00:18:25,289 [Worker-186: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-20 00:18:25,296 [Worker-186: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-20 00:24:12,044 [Worker-193: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-20 00:24:12,073 [Worker-193: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-20 00:24:12,077 [Worker-193: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-20 00:24:37,833 [Worker-188: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-20 00:24:37,873 [Worker-188: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-20 00:24:37,875 [Worker-188: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-20 01:44:43,262 [Worker-237: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-20 01:44:43,374 [Worker-237: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-20 01:44:43,383 [Worker-237: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-20 01:45:37,653 [Worker-235: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-20 01:45:37,678 [Worker-235: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-20 01:45:37,684 [Worker-235: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-20 01:48:38,399 [Worker-238: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-20 01:48:38,417 [Worker-238: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-20 01:48:38,420 [Worker-238: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-20 01:49:40,299 [Worker-240: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-20 01:49:40,339 [Worker-240: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-20 01:49:40,344 [Worker-240: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-20 01:50:01,878 [Worker-239: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-20 01:50:01,889 [Worker-239: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-20 01:50:01,895 [Worker-239: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-20 01:51:16,256 [Worker-240: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-20 01:51:16,270 [Worker-240: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-20 01:51:16,273 [Worker-240: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-20 01:57:23,203 [Worker-237: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-20 01:57:23,219 [Worker-237: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-20 01:57:23,222 [Worker-237: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-20 02:19:15,021 [Worker-248: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-20 02:19:15,040 [Worker-248: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-20 02:19:15,044 [Worker-248: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-20 02:25:36,123 [Worker-251: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-20 02:25:36,144 [Worker-251: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-20 02:25:36,151 [Worker-251: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-20 07:53:35,339 [Worker-253: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-20 07:53:35,426 [Worker-253: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-20 07:53:35,444 [Worker-253: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-20 07:53:49,023 [Worker-254: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-20 07:53:49,200 [Worker-254: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-20 07:53:49,208 [Worker-254: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-20 07:54:12,605 [Worker-253: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-20 07:54:12,812 [Worker-253: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-20 07:54:12,817 [Worker-253: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-20 07:54:27,741 [Worker-252: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-20 07:54:27,755 [Worker-252: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-20 07:54:27,759 [Worker-252: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-20 08:15:39,243 [Worker-252: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-20 08:15:39,637 [Worker-252: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-20 08:15:39,650 [Worker-252: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-20 08:17:29,752 [Worker-255: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-20 08:17:29,854 [Worker-255: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-20 08:17:29,858 [Worker-255: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-20 08:18:32,629 [Worker-258: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-20 08:18:32,680 [Worker-258: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-20 08:18:32,687 [Worker-258: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-20 08:27:03,662 [Worker-260: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-20 08:27:03,696 [Worker-260: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-20 08:27:03,705 [Worker-260: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-20 08:40:36,033 [Worker-265: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-20 08:40:36,084 [Worker-265: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-20 08:40:36,088 [Worker-265: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-20 08:42:54,458 [Worker-261: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-20 08:42:54,519 [Worker-261: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-20 08:42:54,538 [Worker-261: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-20 08:45:38,185 [Worker-267: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-20 08:45:38,250 [Worker-267: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-20 08:45:38,255 [Worker-267: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-20 08:46:09,045 [Worker-270: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-20 08:46:09,074 [Worker-270: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-20 08:46:09,087 [Worker-270: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-20 08:49:26,126 [Worker-266: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-20 08:49:26,181 [Worker-266: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-20 08:49:26,190 [Worker-266: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-20 08:49:45,724 [Worker-274: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-20 08:49:45,887 [Worker-274: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-20 08:49:45,903 [Worker-274: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-20 08:50:03,157 [Worker-276: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-20 08:50:03,179 [Worker-276: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-20 08:50:03,182 [Worker-276: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-20 08:50:17,126 [Worker-274: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-20 08:50:17,141 [Worker-274: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-20 08:50:17,145 [Worker-274: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-20 09:04:00,987 [Worker-279: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-20 09:04:01,028 [Worker-279: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-20 09:04:01,038 [Worker-279: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-20 09:04:26,843 [Worker-281: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-20 09:04:26,876 [Worker-281: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-20 09:04:26,894 [Worker-281: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-20 09:04:47,084 [Worker-279: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-20 09:04:47,096 [Worker-279: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-20 09:04:47,103 [Worker-279: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-20 09:05:10,874 [Worker-279: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-20 09:05:10,887 [Worker-279: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-20 09:05:10,891 [Worker-279: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-20 09:22:57,743 [Worker-293: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-20 09:22:57,942 [Worker-293: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-20 09:22:57,951 [Worker-293: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-20 09:26:53,525 [Worker-295: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-20 09:26:53,698 [Worker-295: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-20 09:26:53,714 [Worker-295: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-20 09:36:12,611 [Worker-291: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-20 09:36:12,717 [Worker-291: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-20 09:36:12,727 [Worker-291: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-20 10:36:17,568 [Worker-327: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-20 10:36:17,710 [Worker-327: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-20 10:36:17,714 [Worker-327: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-20 10:36:54,852 [Worker-328: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-20 10:36:54,928 [Worker-328: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-20 10:36:54,932 [Worker-328: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-20 15:39:21,967 [Worker-326: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-20 15:39:22,092 [Worker-326: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-20 15:39:22,101 [Worker-326: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-20 15:40:26,530 [Worker-325: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-20 15:40:26,631 [Worker-325: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-20 15:40:26,637 [Worker-325: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-20 15:48:02,209 [Worker-331: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-20 15:48:02,422 [Worker-331: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-20 15:48:02,436 [Worker-331: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-20 15:53:23,495 [Worker-331: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-20 15:53:23,614 [Worker-331: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-20 15:53:23,620 [Worker-331: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-20 15:53:51,096 [Worker-330: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-20 15:53:51,267 [Worker-330: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-20 15:53:51,278 [Worker-330: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-20 15:58:20,379 [Worker-325: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-20 15:58:20,487 [Worker-325: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-20 15:58:20,492 [Worker-325: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-20 16:12:54,723 [Worker-331: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-20 16:12:54,896 [Worker-331: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-20 16:12:54,904 [Worker-331: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-20 16:13:50,320 [Worker-326: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-20 16:13:50,394 [Worker-326: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-20 16:13:50,397 [Worker-326: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-20 16:19:05,930 [Worker-327: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-20 16:19:05,998 [Worker-327: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-20 16:19:06,004 [Worker-327: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-20 16:31:00,522 [Worker-331: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-20 16:31:00,637 [Worker-331: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-20 16:31:00,647 [Worker-331: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-20 16:33:16,423 [Worker-323: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-20 16:33:16,441 [Worker-323: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-20 16:33:16,456 [Worker-323: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-20 16:36:15,564 [Worker-325: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-20 16:36:15,625 [Worker-325: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-20 16:36:15,630 [Worker-325: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-20 16:41:09,423 [Worker-334: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-20 16:41:09,543 [Worker-334: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-20 16:41:09,549 [Worker-334: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-20 16:46:36,109 [Worker-323: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-20 16:46:36,244 [Worker-323: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-20 16:46:36,254 [Worker-323: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-20 16:53:11,132 [Worker-325: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-20 16:53:11,162 [Worker-325: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-20 16:53:11,167 [Worker-325: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-20 16:55:47,347 [Worker-335: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-20 16:55:47,389 [Worker-335: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-20 16:55:47,397 [Worker-335: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-20 17:02:10,522 [Worker-337: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-20 17:02:10,572 [Worker-337: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-20 17:02:10,580 [Worker-337: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-20 17:02:23,305 [Worker-337: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-20 17:02:23,399 [Worker-337: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-20 17:02:23,403 [Worker-337: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-20 17:07:48,916 [Worker-346: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-20 17:07:48,942 [Worker-346: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-20 17:07:48,948 [Worker-346: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-20 17:08:51,945 [Worker-343: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-20 17:08:52,031 [Worker-343: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-20 17:08:52,037 [Worker-343: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-20 17:12:32,916 [Worker-346: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-20 17:12:32,950 [Worker-346: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-20 17:12:32,959 [Worker-346: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-20 17:16:00,462 [Worker-343: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-20 17:16:00,500 [Worker-343: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-20 17:16:00,504 [Worker-343: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-20 17:18:12,136 [Worker-342: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-20 17:18:12,170 [Worker-342: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-20 17:18:12,175 [Worker-342: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-20 17:29:35,531 [Worker-350: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-20 17:29:35,675 [Worker-350: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-20 17:29:35,681 [Worker-350: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-20 17:36:24,066 [Worker-342: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-20 17:36:24,141 [Worker-342: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-20 17:36:24,146 [Worker-342: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-20 17:36:54,798 [Worker-360: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-20 17:36:54,848 [Worker-360: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-20 17:36:54,852 [Worker-360: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-20 17:39:15,028 [Worker-361: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-20 17:39:15,049 [Worker-361: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-20 17:39:15,051 [Worker-361: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-20 17:46:35,160 [Worker-366: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-20 17:46:35,292 [Worker-366: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-20 17:46:35,298 [Worker-366: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-20 17:56:01,079 [Worker-372: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-20 17:56:01,099 [Worker-372: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-20 17:56:01,102 [Worker-372: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-20 17:56:24,706 [Worker-370: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-20 17:56:24,719 [Worker-370: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-20 17:56:24,722 [Worker-370: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-20 17:58:09,413 [Worker-373: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-20 17:58:09,426 [Worker-373: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-20 17:58:09,429 [Worker-373: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-20 19:14:53,843 [Worker-373: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-20 19:14:54,015 [Worker-373: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-20 19:14:54,022 [Worker-373: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-20 19:43:16,631 [Worker-378: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-20 19:43:16,671 [Worker-378: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-20 19:43:16,676 [Worker-378: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-20 19:46:26,096 [Worker-373: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-20 19:46:26,149 [Worker-373: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-20 19:46:26,158 [Worker-373: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-20 19:46:39,982 [Worker-377: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-20 19:46:40,053 [Worker-377: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-20 19:46:40,057 [Worker-377: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources
+2025-08-20 19:47:34,354 [Worker-375: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-08-20 19:47:34,441 [Worker-375: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-08-20 19:47:34,445 [Worker-375: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\cafarfan\Desktop\UNI\7 SEMESTRE\METODOLOGIAS Y ESTANDARES DE CALIDAD\Gestión_Proyectos\gestion_proyectos\src\test\resources

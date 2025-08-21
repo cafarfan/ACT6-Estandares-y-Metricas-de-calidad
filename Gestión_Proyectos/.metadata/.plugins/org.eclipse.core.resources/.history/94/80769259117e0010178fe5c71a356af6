@@ -1,0 +1,16 @@
+package co.gestionproyectos.repository;
+
+import java.util.List;
+
+import co.gestionproyectos.entity.Equipo;
+
+public interface EquipoRepositoryI {
+
+	Equipo insertEquipo(Equipo equipo);
+    Equipo updateEquipo(Equipo equipo);
+    int deleteEquipo(Equipo equipo);
+    Equipo findIdEquipo(int id);
+    List<Equipo> listEquipos();
+    List<Equipo> findByUsuario(int usuarioId);
+	
+}

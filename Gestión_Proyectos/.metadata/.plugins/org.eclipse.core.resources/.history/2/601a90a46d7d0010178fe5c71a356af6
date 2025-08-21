@@ -1,0 +1,5 @@
+package co.gestionproyectos.repository;
+
+public interface UsuarioRepositoryI {
+
+}

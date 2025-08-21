@@ -1,0 +1,33 @@
+package co.gestionproyectos.controller;
+
+import java.util.List;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RequestParam;
+import org.springframework.web.bind.annotation.RestController;
+
+import co.gestionproyectos.entity.Proyecto;
+import co.gestionproyectos.services.ProyectoServiceI;
+
+@RestController
+@RequestMapping(value = "proyect")
+public class ProyectoController {
+
+	@Autowired
+	ProyectoServiceI proyectoService;
+
+	@GetMapping(value = "proyectos")
+	public List<Proyecto> listarProyectos() {
+		return proyectoService.listProyectos();
+	}
+
+	@GetMapping(value = "proyectos-id")
+	public ResponseEntity<Proyecto> getProyectoById(@RequestParam("id") int id) {
+        return proyectoService.findIdProyecto(id)
+                .map(ResponseEntity::ok)
+                .orElse(ResponseEntity.notFound().build());
+    }
+
+}

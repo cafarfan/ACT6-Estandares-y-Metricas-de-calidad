@@ -1,0 +1,61 @@
+package co.gestionproyectos.services;
+
+import java.util.List;
+import java.util.Optional;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Service;
+
+import co.gestionproyectos.entity.Equipo;
+import co.gestionproyectos.repository.EquipoRepositoryI;
+
+@Service
+public class EquipoService implements EquipoServiceI {
+	
+	@Autowired
+	EquipoRepositoryI dao;
+
+	@Override
+	public Equipo insertEquipo(Equipo equipo) {
+		
+		return dao.insertEquipo(equipo);
+	}
+
+	@Override
+    public Equipo updateEquipo(Equipo equipo) {
+        Optional<Equipo> existente = dao.findIdEquipo(equipo.getId());
+        if (existente.isEmpty()) {
+            throw new RuntimeException("El equipo con ID " + equipo.getId() + " no existe.");
+        }
+        return dao.updateEquipo(equipo);
+    }
+
+	 @Override
+	    public boolean deleteEquipo(int id) {
+	        Optional<Equipo> equipoOpt = dao.findIdEquipo(id);
+	        if (equipoOpt.isEmpty()) {
+	            return false;
+	        }
+	        return dao.deleteEquipo(equipoOpt.get()) > 0;
+	    }
+
+	@Override
+	public Optional<Equipo> findIdEquipo(int id) {
+		
+		return dao.findIdEquipo(id);
+	}
+
+	@Override
+	public List<Equipo> listEquipos() {
+		
+		return dao.listEquipos();
+	}
+
+	@Override
+	public List<Equipo> findByUsuario(int usuarioId) {
+		
+		return dao.findByUsuario(usuarioId);
+	}
+	
+
+}
